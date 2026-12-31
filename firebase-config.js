@@ -6,5 +6,4 @@ export const firebaseConfig = {
   storageBucket: "apartamento-becs.firebasestorage.app",
   messagingSenderId: "787650381057",
   appId: "1:787650381057:web:8ab1377acd3350a2888700"
-  databaseURL: "https://apartamento-becs-default-rtdb.europe-west1.firebasedatabase.app",
 };
